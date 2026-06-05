@@ -63,8 +63,8 @@ Coordinates multi-system hackathon deployments and implements the **MedGemma** A
 
 #### 🚀 Quick Start — Deploying on Two Systems
 *   **Step 1: UHI Switch**:
-    *   Hosted Server: `https://uhi-switch-production.up.railway.app`
-    *   API Docs: `https://uhi-switch-production.up.railway.app/docs`
+    *   Hosted Server: `http://103.165.11.65:8080`
+    *   API Docs: `http://103.165.11.65:8080/docs`
 *   **Step 2: Deploy Hospital A (System 1)**:
     ```bash
     cd CARE/hospital-a
